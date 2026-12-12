@@ -1,0 +1,5 @@
+/* House default (Jon, 2026-12-12), the iPhone half of no-context-menu.js: iOS Safari never fires `contextmenu`
+ * on a long press, so the script cannot stop its "Save image / Open link" sheet. This turns that sheet off on the
+ * page and gives it back to form fields. Text selection is not affected. */
+body { -webkit-touch-callout: none; }
+input, textarea, select, [contenteditable]:not([contenteditable="false"]) { -webkit-touch-callout: default; }
