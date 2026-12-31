@@ -1,4 +1,4 @@
-/* House default (Jon, 2026-12-12): every public site blocks the right-click menu on the page.
+/* House default: every public site blocks the right-click menu on the page.
  * Form fields keep theirs, so paste, spellcheck and autofill still work there.
  * Load it on every page as a deferred script file (/js/no-context-menu.js), or paste it inline. This comment must never hold a
  * closing script tag: pasted inline, the browser would end the script there and the block would silently not run.
